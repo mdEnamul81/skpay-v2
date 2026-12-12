@@ -1,12 +1,5 @@
 # skpay v2
 
-Android payment dashboard project. The repository is a staging workspace; no live deployment is configured.
+Staging repository. Existing account backend module and unchanged security regression tests migrated from txid-verifier. Tests use temporary SQLite, not production data. No deployment or Android build configured. The new Gateway revision has not been imported. No live credentials, production database, bot source, or signing keys are included.
 
-## Safety and release requirements
-- Keep credentials, personal payment data and local databases out of Git.
-- Device-reported payment information is not settlement confirmation.
-- Real wallet credit requires independently confirmed settlement, exact order matching and duplicate protection.
-- Preserve existing account-isolation and unverified-payment regression tests.
-- Do not publish an APK or replace a live server until the release has passed Android compilation and integration testing.
-
-Current status: repository initialized; Android and backend source migration incomplete.
+Real credit requires independently confirmed settlement or owner review. Do not treat SMS reports as settlement confirmation.
